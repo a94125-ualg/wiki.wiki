@@ -15,7 +15,7 @@ Instalar o sistema operativo Ubuntu num computador ou numa máquina virtual.
 ## 3. Transferir o Ubuntu
 
 1. Aceder ao site oficial:
-   https://ubuntu.com/download/desktop
+   (ubuntu)[https://ubuntu.com/download/desktop]
 
 2. Selecionar a versão pretendida.
 3. Descarregar o ficheiro ISO.
